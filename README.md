@@ -13,8 +13,7 @@ You may also find these useful (one-click to download all [here](https://drive.g
 • [Video Freckles Remover](https://github.com/pftq/Video-Freckles-Remover) (basic skin airbrushing/cleanup)\
 • [Video Restore](https://github.com/pftq/Video-Restore) (fixes deterioration from AI edit tools)\
 • [Video Debanding](https://github.com/pftq/Video-Debanding) (fixes jagged banding from overprocessing/compression)\
-• [Adobe CS5 MP4 Fix for Color Tint](https://github.com/pftq/Adobe-CS5-MP4-Fix-for-Color-Tint) (fixes the pink tint old Premiere adds to MP4s)\
-• [Screencaps Generator](https://github.com/pftq/Screencaps-Generator) (smart screencaps selection + gallery grid sheet)
+• [Adobe CS5 MP4 Fix for Color Tint](https://github.com/pftq/Adobe-CS5-MP4-Fix-for-Color-Tint) (fixes the pink tint old Premiere adds to MP4s)
 
 The issue has long been documented for Adobe in particular but never fixed.  The problem appears to be that the AAC audio spec requires metadata to indicate where the audio actually starts, but Adobe doesn't supply it.  This tool simply adds it in.
 - https://community.adobe.com/questions-729/audio-out-of-sync-when-exporting-h-264-1421574
